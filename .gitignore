@@ -1,0 +1,6 @@
+.DS_Store
+*.beam
+*.hi
+*.o
+*.out
+*.log
