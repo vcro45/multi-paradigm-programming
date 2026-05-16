@@ -1,6 +1,6 @@
-# Programming Languages Exercises
+# Multi-Paradigm Programming
 
-Small exercises across functional, logic, and concurrent programming languages.
+A compact set of examples across functional, logic, and concurrent programming paradigms.
 
 - `list_functions.hs`: list processing, calculator helpers, infinite sequences
 - `sudoku_and_lists.pl`: Prolog list predicates and Sudoku solver
